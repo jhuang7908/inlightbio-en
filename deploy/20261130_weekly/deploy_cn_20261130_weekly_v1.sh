@@ -197,14 +197,18 @@ I="$NEW_REL_DIR/index.html"
 for pat in \
   'w-20261130-93b207d3' \
   'china-inlicensing-2026' \
-  'zhongmou-zm02-license' \
-  'nmpa-class1-20261126' \
   'deal_china_inlicensing_20261130_v1.webp' \
   'deal_zhongmou_zm02_20261130_v1.webp' \
   'deal_nmpa_class1_20261130_v1.webp' \
-  'pages/newco-part6.html' \
   '反向'; do
   grep -qF "$pat" "$I" || abort "staged homepage missing: $pat" STAGE
+done
+# Deal slugs live in feed JSON and sitemap — not all are literal strings in index.html.
+for src in content/latest.json content/weekly_deals.js sitemap.xml; do
+  F="$NEW_REL_DIR/$src"
+  for pat in 'zhongmou-zm02-license' 'nmpa-class1-20261126' 'china-inlicensing-2026'; do
+    grep -qF "$pat" "$F" || abort "staged $src missing: $pat" STAGE
+  done
 done
 grep -qE 'deal_74_2026112' "$I" || abort "staged homepage dropped deal_74 cover mapping" STAGE
 grep -qE 'preview-ribbon|此页为未上线预览|勿合并' "$I" && abort "preview text in staged homepage" STAGE
@@ -219,6 +223,7 @@ grep -qF 'InLight 编辑部' "$P6" || abort "part6 missing InLight 编辑部 byl
 NR="$NEW_REL_DIR/pages/newco-report.html"
 grep -qF '第6期' "$NR" || abort "directory missing 第6期" STAGE
 grep -qF '2026-11-30' "$NR" || abort "directory missing Part 6 date 2026-11-30" STAGE
+grep -qF 'newco-part6.html' "$NR" || abort "directory missing newco-part6.html link" STAGE
 
 CAST="$NEW_REL_DIR/pages/article/w-20261130-93b207d3.html"
 grep -qF 'InLight 编辑部' "$CAST" || abort "CAST page missing InLight 编辑部 byline" STAGE
@@ -297,7 +302,11 @@ C=$(curl -s --retry 3 "${curl_resolve[@]}" -o "$TMPD/live_index.html" -w '%{http
 [[ "$C" == "200" ]] || fail_restored "live homepage HTTP $C" VERIFY_FILE
 grep -qF 'w-20261130-93b207d3' "$TMPD/live_index.html" || fail_restored "live homepage missing CAST slug" VERIFY_CONTENT
 grep -qF 'china-inlicensing-2026' "$TMPD/live_index.html" || fail_restored "live homepage missing Reverse BD slug" VERIFY_CONTENT
-grep -qF 'pages/newco-part6.html' "$TMPD/live_index.html" || fail_restored "live homepage missing Part 6 link" VERIFY_CONTENT
+grep -qF 'deal_zhongmou_zm02_20261130_v1.webp' "$TMPD/live_index.html" || fail_restored "live homepage missing Zhongmou cover" VERIFY_CONTENT
+# Part 6 is on the NewCo directory / dedicated page, not the homepage card.
+C=$(curl -s --retry 3 "${curl_resolve[@]}" -o "$TMPD/live_p6.html" -w '%{http_code}' "$SITE_ORIGIN/pages/newco-part6.html" || true)
+[[ "$C" == "200" ]] || fail_restored "live part6 HTTP $C" VERIFY_CONTENT
+grep -qF '首付水平主要取决于开发阶段与买方类型' "$TMPD/live_p6.html" || fail_restored "live part6 missing official title" VERIFY_CONTENT
 
 for p in "${CANARIES_PRESENT[@]}"; do
   C=$(curl -s --retry 3 -o "$TMPD/c" -w '%{http_code}' "${curl_resolve[@]}" "$SITE_ORIGIN/$p" || true)
