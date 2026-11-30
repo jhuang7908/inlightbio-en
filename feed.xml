@@ -3,7 +3,63 @@
 <channel>
   <title>InLight Bio</title><link>https://inlightbio.com/</link><description>New biomedical science briefs, plus biopharma out-licensing, NewCo and clinical-data briefs.</description><language>en</language>
   <atom:link href="https://inlightbio.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 28 Nov 2026 07:05:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 -0500</lastBuildDate>
+    <item>
+    <title>Computational redesign raises CAST integration activity about 100-fold; structure explains the licensing mechanism</title>
+    <link>https://inlightbio.com/science/w-cast-integration/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-cast-integration/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 -0500</pubDate>
+    <category>Science</category>
+    <description>Two open-access Nature papers published on 25 November 2026. Kellogg et al. tested 500 VchCAST TnsA designs; 67% were more active than wild type. The top design, D1A, carries 27 mutations, with a log2 activity score of 6.37 and a specificity score of −0.27; in vivo integration activity rose about 100-fold versus TnsA wild type, and 98% of insertions were on-target, 82 bp from the PAM. Jinek and Sternberg et al. report a 1.2 MDa holocomplex of Pse CAST, showing that catalysis opens only after full assembly.</description>
+    </item>
+    <item>
+    <title>“Reverse BD” deal value doubles: Chinese drugmakers scale up in-licensing of overseas pipelines</title>
+    <link>https://inlightbio.com/news/china-inlicensing-2026/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/china-inlicensing-2026/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:30:00 -0500</pubDate>
+    <category>Industry</category>
+    <description>Citing PharmCube, the Securities Times reported on 30 November 2026 that the potential total of China license-in deals was less than US$1 billion in 2025, while six deals already disclosed in 2026 exceed US$2 billion in potential value. Three named examples are checked against company filings: Amoytop–Aligos, Everest Medicines–Dimerix, and Henlius–Amberstone.</description>
+    </item>
+    <item>
+    <title>Zhongmou licenses ex-Greater China rights to ZM-02 ophthalmic injection to an undisclosed Company A, for up to US$110 million</title>
+    <link>https://inlightbio.com/news/zhongmou-zm02-license/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/zhongmou-zm02-license/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:20:00 -0500</pubDate>
+    <category>Licensing</category>
+    <description>Wuhan Haite Biopharmaceutical announced on 30 November 2026 that affiliate Zhongmou Medical has signed an overseas exclusive license for ZM-02 and has already received the upfront. The buyer is an undisclosed “Company A.” Rights exclude mainland China, Hong Kong, Macau and Taiwan. Upfront plus milestones are capped at US$110 million; the standalone upfront amount is not disclosed.</description>
+    </item>
+    <item>
+    <title>CAR-engineered ILC2s improve endpoint survival in a xenogeneic GVHD model</title>
+    <link>https://inlightbio.com/science/w-car-ilc2/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-car-ilc2/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:10:00 -0500</pubDate>
+    <category>Science</category>
+    <description>An open-access Nature Immunology paper published on 23 November 2026 reports that IL-10-producing human type 2 innate lymphoid cells (ILC2 10) can be equipped with CARs containing CD28, CD3ζ, or both. In a xenogeneic GVHD model, endpoint survival was 75% for A2.CD28z-CAR-ILC2 10, versus 16.7% for control ILC2 10 and 30% for A2.z-CAR-ILC2 10.</description>
+    </item>
+    <item>
+    <title>MEND: mRNA-encoded helper proteins boost DNA delivery</title>
+    <link>https://inlightbio.com/science/w-mend-dna-delivery/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-mend-dna-delivery/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:05:00 -0500</pubDate>
+    <category>Science</category>
+    <description>An open-access Nature Biotechnology Brief Communication published on 24 November 2026 describes MEND (mRNA-enhanced DNA delivery): co-delivering helper-encoding mRNA with DNA. With BAF v3 as the in vivo example, peak expression rose 16-fold for liver-targeted LNP (10 µg), 4-fold for lung-targeted LNP lasting more than 20 days (5 µg), and 14-fold after intradermal injection lasting more than 14 days (1.5 µg). Liver and lung in vivo quantification is n = 2 per group; intradermal is n = 3.</description>
+    </item>
+    <item>
+    <title>ORIDTP designs dual-target therapeutic peptides (brief, based on the abstract)</title>
+    <link>https://inlightbio.com/science/w-oridtp-dual-peptides/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-oridtp-dual-peptides/</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 -0500</pubDate>
+    <category>Science</category>
+    <description>This is an abstract-based brief, not a full-text review. A Nature paper published on 25 November 2026 describes the AI platform ORIDTP for designing dual-target therapeutic peptides. Six GLP-1R/GCGR co-agonists exceeded the strongest natural ligands of each receptor; lead peptide GA-Dual.R5.S3 induced “substantial weight loss” and glycemic improvement, with no weight-loss percentage in the abstract. Of 15 PD-1/CTLA-4 dual blockers, 8 blocked both checkpoint interactions and 3 showed in vivo antitumor activity; lead peptide IC-Dual.P3 reduced tumor volume by 94.2% versus control.</description>
+    </item>
+    <item>
+    <title>NMPA approved four Class 1 innovative drugs on 26 November, two of them GSK imports</title>
+    <link>https://inlightbio.com/news/nmpa-class1-20261126/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/nmpa-class1-20261126/</guid>
+    <pubDate>Thu, 26 Nov 2026 12:00:00 -0500</pubDate>
+    <category>Regulatory</category>
+    <description>On 26 November 2026, China’s NMPA approved four Class 1 innovative drugs: deutemabaloxavir tablets, linerixibat tablets, contezolid fosamil for injection, and bepirovirsen sodium injection. Linerixibat and bepirovirsen were filed by GlaxoSmithKline Trading Services Limited and are imported Class 1 drugs. Names, applicants and indications are restated from multiple consistent reports attributing the notices to the NMPA website.</description>
+    </item>
     <item>
     <title>Treasury's COINS proposal would bar U.S. investment in Chinese drug developers. Pure licenses look safe; NewCos should worry about two words: "joint venture"</title>
     <link>https://inlightbio.com/news/us-coins-biotech-outbound-rule/</link>
