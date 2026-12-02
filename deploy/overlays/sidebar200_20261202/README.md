@@ -1,0 +1,1 @@
+Overlay for the CN (inlightbio.cn) 2026-12-02 sidebar-200px deploy: byte-exact copies of index.html and site.css from therasik-inlight main f45a89f (PR #162). Used by deploy_cn_20261202_sidebar200.sh on the Aliyun host. Not part of the EN site.
