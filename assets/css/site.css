@@ -218,20 +218,20 @@ a.tile .tk::after{content:" →";opacity:.55}
   .navshell>*,.footshell>*{grid-column:2;padding-left:4px;padding-right:4px}
 }
 @media (min-width:1700px){
-  .navshell,.footshell{grid-template-columns:176px minmax(0,1fr) 312px;max-width:1700px}
+  .navshell,.footshell{grid-template-columns:200px minmax(0,1fr) 200px;max-width:1700px}
 }
 .col{min-width:0}
 .view{min-height:62vh;align-content:start;min-width:0}
 .rail{display:none}
 @media (min-width:1440px){
-  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:18px;max-width:1560px;padding:0 10px}
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:18px;max-width:1560px;padding:0 10px}
   .rail{display:block;position:sticky;top:60px;height:calc(100vh - 80px);overflow-y:auto;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px}
   .railin{display:grid;gap:10px;align-content:start}
   .rail-l{border-right:1px solid var(--line)}
   .rail-r{border-left:1px solid var(--line)}
 }
 @media (min-width:1700px){
-  .shell{grid-template-columns:220px minmax(0,1fr) 220px;max-width:1780px}
+  .shell{grid-template-columns:200px minmax(0,1fr) 200px;max-width:1780px}
 }
 .adbox{border:1px dashed var(--line);border-radius:9px;background:var(--surface);display:grid;place-content:center;gap:3px;text-align:center;padding:8px 6px}
 .adbox b{font-size:11.5px;letter-spacing:.05em;color:var(--accent);font-weight:700}
@@ -902,14 +902,14 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 /* Side rails: ad slots, falling back to the list of sources we cite. Desktop >=1440 only. */
 .rail{display:none}
 @media (min-width:1440px){
-  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:16px;max-width:1560px;padding:0 12px;align-items:start}
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:16px;max-width:1560px;padding:0 12px;align-items:start}
   .shell>.col{min-width:0}
   .rail{display:block;position:sticky;top:64px;max-height:calc(100vh - 80px);overflow-y:auto;scrollbar-width:thin;margin-top:16px;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px;box-sizing:border-box}
   .rail-l{border-right:1px solid var(--line)}
   .rail-r{border-left:1px solid var(--line)}
   .footshell{max-width:1560px;padding:0 12px}
 }
-@media (min-width:1640px){.shell{grid-template-columns:220px minmax(0,1180px) 220px;justify-content:center;max-width:1640px}.footshell{max-width:1640px}}
+@media (min-width:1640px){.shell{grid-template-columns:200px minmax(0,1180px) 200px;justify-content:center;max-width:1640px}.footshell{max-width:1640px}}
 .railin{display:grid;gap:10px;align-content:start}
 .ad-slot{display:block;min-width:0}
 .srclist{display:grid;gap:9px}
@@ -984,8 +984,8 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 .srline{display:flex;justify-content:space-between;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:5px 8px;font-size:11px;font-weight:700;color:var(--fg)}
 .srclist .srnote{margin-top:3px;padding:6px 8px;font-size:10px}
 /* v12b-2: wider rails at 1440+, logo box takes the row; count as compact figure on the right */
-@media (min-width:1440px){.shell{grid-template-columns:220px minmax(0,1fr) 220px}}
-@media (min-width:1640px){.shell{grid-template-columns:220px minmax(0,1180px) 220px}}
+@media (min-width:1440px){.shell{grid-template-columns:200px minmax(0,1fr) 200px}}
+@media (min-width:1640px){.shell{grid-template-columns:200px minmax(0,1180px) 200px}}
 .srlogo{grid-template-columns:minmax(0,1fr) 22px;column-gap:6px;padding:6px 7px 6px 9px}
 .srlogo .lg{height:26px;justify-content:center}
 .srlogo .lg img{width:auto;height:auto;max-width:100%;max-height:100%}
@@ -1017,11 +1017,11 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 }
 /* Side rails: wider at >=1600, normal page flow (not sticky) so every source card is reachable */
 @media (min-width:1440px){
-  .shell{grid-template-columns:220px minmax(0,1fr) 220px}
+  .shell{grid-template-columns:200px minmax(0,1fr) 200px}
   .rail{position:static;height:auto;max-height:none;overflow:visible}
 }
-@media (min-width:1600px){.shell{grid-template-columns:220px minmax(0,1fr) 220px;max-width:1720px}.footshell{max-width:1720px}}
-@media (min-width:1800px){.shell{grid-template-columns:220px minmax(0,1180px) 220px;justify-content:center;max-width:1800px}.footshell{max-width:1800px}}
+@media (min-width:1600px){.shell{grid-template-columns:200px minmax(0,1fr) 200px;max-width:1720px}.footshell{max-width:1720px}}
+@media (min-width:1800px){.shell{grid-template-columns:200px minmax(0,1180px) 200px;justify-content:center;max-width:1800px}.footshell{max-width:1800px}}
 .srclist{gap:8px}
 .srcard2{display:grid;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);min-width:0}
 .srcard2:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 2px 10px rgba(20,60,40,.07)}
@@ -1310,12 +1310,12 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 .sbox,.sec,.meta{grid-template-columns:minmax(0,1fr)}
 .spage .sbox p,.spage .sbox li,.citebox .cite,.amain p,.amain li,.sec p,.sec li,.meta p,.side2 .sbox p,.side2 .small,.pv-card li,.sgrid a,.abody a{overflow-wrap:anywhere}
 @media (max-width:860px){.sgrid,.pv-art .abody{grid-template-columns:minmax(0,1fr)}}
-/* 2026-11-27: keep side rails from 1280px, but never narrower than 240px.
+/* 2026-11-27: keep side rails from 1280px (2026-12-02: all rails unified to 200px).
    The previous 160px tracks left ~15px for the TheraSik title and broke it letter-by-letter
    on common laptop widths (1280 / 1366, or 1920@150%). Stack the platform card in this
    range; hide the mid-page duplicate. 1440+ rail widths stay as set above. */
 @media (min-width:1280px) and (max-width:1439px){
-  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:16px;max-width:1440px;padding:0 12px;align-items:start}
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:16px;max-width:1440px;padding:0 12px;align-items:start}
   .shell>.col{min-width:0}
   .rail{display:block;position:static;height:auto;max-height:none;overflow:visible;margin-top:16px;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px;box-sizing:border-box}
   .railin{display:grid;gap:10px;align-content:start}
