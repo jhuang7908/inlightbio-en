@@ -224,7 +224,7 @@ a.tile .tk::after{content:" →";opacity:.55}
 .view{min-height:62vh;align-content:start;min-width:0}
 .rail{display:none}
 @media (min-width:1440px){
-  .shell{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:18px;max-width:1560px;padding:0 10px}
+  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:18px;max-width:1560px;padding:0 10px}
   .rail{display:block;position:sticky;top:60px;height:calc(100vh - 80px);overflow-y:auto;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px}
   .railin{display:grid;gap:10px;align-content:start}
   .rail-l{border-right:1px solid var(--line)}
@@ -902,14 +902,14 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 /* Side rails: ad slots, falling back to the list of sources we cite. Desktop >=1440 only. */
 .rail{display:none}
 @media (min-width:1440px){
-  .shell{display:grid;grid-template-columns:172px minmax(0,1fr) 172px;gap:16px;max-width:1560px;padding:0 12px;align-items:start}
+  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:16px;max-width:1560px;padding:0 12px;align-items:start}
   .shell>.col{min-width:0}
   .rail{display:block;position:sticky;top:64px;max-height:calc(100vh - 80px);overflow-y:auto;scrollbar-width:thin;margin-top:16px;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px;box-sizing:border-box}
   .rail-l{border-right:1px solid var(--line)}
   .rail-r{border-left:1px solid var(--line)}
   .footshell{max-width:1560px;padding:0 12px}
 }
-@media (min-width:1640px){.shell{grid-template-columns:200px minmax(0,1180px) 200px;justify-content:center;max-width:1640px}.footshell{max-width:1640px}}
+@media (min-width:1640px){.shell{grid-template-columns:220px minmax(0,1180px) 220px;justify-content:center;max-width:1640px}.footshell{max-width:1640px}}
 .railin{display:grid;gap:10px;align-content:start}
 .ad-slot{display:block;min-width:0}
 .srclist{display:grid;gap:9px}
@@ -984,8 +984,8 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 .srline{display:flex;justify-content:space-between;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:5px 8px;font-size:11px;font-weight:700;color:var(--fg)}
 .srclist .srnote{margin-top:3px;padding:6px 8px;font-size:10px}
 /* v12b-2: wider rails at 1440+, logo box takes the row; count as compact figure on the right */
-@media (min-width:1440px){.shell{grid-template-columns:184px minmax(0,1fr) 184px}}
-@media (min-width:1640px){.shell{grid-template-columns:200px minmax(0,1180px) 200px}}
+@media (min-width:1440px){.shell{grid-template-columns:220px minmax(0,1fr) 220px}}
+@media (min-width:1640px){.shell{grid-template-columns:220px minmax(0,1180px) 220px}}
 .srlogo{grid-template-columns:minmax(0,1fr) 22px;column-gap:6px;padding:6px 7px 6px 9px}
 .srlogo .lg{height:26px;justify-content:center}
 .srlogo .lg img{width:auto;height:auto;max-width:100%;max-height:100%}
