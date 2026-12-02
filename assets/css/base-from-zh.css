@@ -223,7 +223,7 @@ a.tile .tk::after{content:" →";opacity:.55}
 .view{min-height:62vh;align-content:start;min-width:0}
 .rail{display:none}
 @media (min-width:1440px){
-  .shell{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:18px;max-width:1560px;padding:0 10px}
+  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:18px;max-width:1560px;padding:0 10px}
   .rail{display:block;position:sticky;top:60px;height:calc(100vh - 80px);overflow-y:auto;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px}
   .railin{display:grid;gap:10px;align-content:start}
   .rail-l{border-right:1px solid var(--line)}
