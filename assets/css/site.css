@@ -1017,11 +1017,11 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
 }
 /* Side rails: wider at >=1600, normal page flow (not sticky) so every source card is reachable */
 @media (min-width:1440px){
-  .shell{grid-template-columns:268px minmax(0,1fr) 268px}
+  .shell{grid-template-columns:220px minmax(0,1fr) 220px}
   .rail{position:static;height:auto;max-height:none;overflow:visible}
 }
-@media (min-width:1600px){.shell{grid-template-columns:280px minmax(0,1fr) 280px;max-width:1720px}.footshell{max-width:1720px}}
-@media (min-width:1800px){.shell{grid-template-columns:300px minmax(0,1180px) 300px;justify-content:center;max-width:1800px}.footshell{max-width:1800px}}
+@media (min-width:1600px){.shell{grid-template-columns:220px minmax(0,1fr) 220px;max-width:1720px}.footshell{max-width:1720px}}
+@media (min-width:1800px){.shell{grid-template-columns:220px minmax(0,1180px) 220px;justify-content:center;max-width:1800px}.footshell{max-width:1800px}}
 .srclist{gap:8px}
 .srcard2{display:grid;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg);min-width:0}
 .srcard2:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 2px 10px rgba(20,60,40,.07)}
@@ -1315,7 +1315,7 @@ a.ftag:hover{background:color-mix(in srgb,var(--fc) 16%,#fff)}
    on common laptop widths (1280 / 1366, or 1920@150%). Stack the platform card in this
    range; hide the mid-page duplicate. 1440+ rail widths stay as set above. */
 @media (min-width:1280px) and (max-width:1439px){
-  .shell{display:grid;grid-template-columns:240px minmax(0,1fr) 240px;gap:16px;max-width:1440px;padding:0 12px;align-items:start}
+  .shell{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:16px;max-width:1440px;padding:0 12px;align-items:start}
   .shell>.col{min-width:0}
   .rail{display:block;position:static;height:auto;max-height:none;overflow:visible;margin-top:16px;background:color-mix(in srgb,var(--surface) 60%,var(--bg));border-radius:12px;padding:10px;box-sizing:border-box}
   .railin{display:grid;gap:10px;align-content:start}
