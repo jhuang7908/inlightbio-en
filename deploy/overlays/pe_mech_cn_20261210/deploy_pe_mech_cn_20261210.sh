@@ -7,8 +7,8 @@
 # Usage (on the server, as root): bash deploy_pe_mech_cn_20261210.sh
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
-# Aliyun CN server cannot reach raw.githubusercontent.com (SSL_ERROR_SYSCALL); fetch via jsDelivr pinned to commit __PIN__.
-PIN="${PIN:-__PIN__}"
+# Aliyun CN server cannot reach raw.githubusercontent.com (SSL_ERROR_SYSCALL); fetch via jsDelivr pinned to commit 86284e2139cf425df861dacb568a54759b4872dd.
+PIN="${PIN:-86284e2139cf425df861dacb568a54759b4872dd}"
 RELPATH="deploy/overlays/pe_mech_cn_20261210"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 WEBP="w-20261216-6b1f2a90_fig_zh_v2_web.webp"
