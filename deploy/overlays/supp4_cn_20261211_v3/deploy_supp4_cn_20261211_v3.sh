@@ -104,8 +104,7 @@ by = {a['id']: a for a in d}
 for aid in ('w-20261207-9611b4342a', 'w-20261207-535259bddb'):
     a = by.get(aid) or {}
     val = (a.get('sum') or a.get('quick_look') or '').strip()
-    print(aid + '	' + val.replace('
-', ' '))
+    print(aid + '	' + val.replace(chr(10), ' '))
 PY
 while IFS=$'	' read -r aid val; do
   echo "LIVE_SUM $aid ${val:0:24}"
