@@ -1,19 +1,31 @@
 #!/usr/bin/env bash
 # InLightBio CN homepage hero update 2026-12-10 (academic lead -> PE lipid; industry lead -> Ribo-Sobi)
 # Source: therasik-inlight main fabc3c8 (PR #170). Overlays only index.html onto the live web root. Deletes nothing.
-# Downloads the overlay tar, checks its sha256, backs up the current index.html, applies in place,
+# Downloads the overlay tar from jsDelivr (pinned commit, mirror fallback), checks its sha256, backs up the current index.html, applies in place,
 # verifies byte-for-byte, writes rollback.sh, then curls the live homepage.
 # Usage (on the server, as root): bash deploy_cn_homepage_heroes_20261210.sh
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
-BASE="${BASE:-https://raw.githubusercontent.com/jhuang7908/inlightbio-en/main/deploy/overlays/cn_homepage_heroes_20261210}"
+# Aliyun CN server cannot reach raw.githubusercontent.com (SSL_ERROR_SYSCALL); fetch via jsDelivr mirrors pinned to commit 6e4e9a4 (PR #113).
+PIN="${PIN:-6e4e9a499a967bb6c85ebed7f14d078fb3e113c0}"
+RELPATH="deploy/overlays/cn_homepage_heroes_20261210"
+MIRRORS="${MIRRORS:-cdn.jsdelivr.net fastly.jsdelivr.net gcore.jsdelivr.net}"
 TARNAME="overlay_cn_homepage_heroes_20261210.tar.gz"
 SHA="8139b8c7e2a525a94f2d201e5a7b98f718ff70fa203c4f4808d397c7bce62253"
 BK="${BKBASE:-/root/inlight_backups_20261210_cn_heroes}/$(date +%Y%m%d_%H%M%S)"
 
 [[ -f "$ROOT/index.html" && -d "$ROOT/pages/article" ]] || { echo "FAIL_ROOT_NOCHANGE $ROOT"; exit 1; }
 mkdir -p "$BK"
-if [[ -n "${1:-}" ]]; then cp "$1" "$BK/$TARNAME"; else curl -fsSL --max-time 120 -o "$BK/$TARNAME" "$BASE/$TARNAME"; fi
+if [[ -n "${1:-}" ]]; then cp "$1" "$BK/$TARNAME"; got=local; else
+  got=""
+  for h in $MIRRORS; do
+    rm -f "$BK/$TARNAME"
+    if curl -fsSL --retry 2 --connect-timeout 15 --max-time 120 -o "$BK/$TARNAME" "https://$h/gh/jhuang7908/inlightbio-en@$PIN/$RELPATH/$TARNAME" && echo "$SHA  $BK/$TARNAME" | sha256sum -c - >/dev/null 2>&1; then got="$h"; break; fi
+    echo "DOWNLOAD_FAIL_OR_SHA_MISMATCH via $h"
+  done
+  [[ -n "$got" ]] || { echo "FAIL_DOWNLOAD_NOCHANGE"; exit 1; }
+fi
+echo "TAR_SOURCE $got"
 echo "$SHA  $BK/$TARNAME" | sha256sum -c - >/dev/null || { echo "FAIL_SHA256_NOCHANGE"; exit 1; }
 echo "SHA256_OK $SHA"
 
