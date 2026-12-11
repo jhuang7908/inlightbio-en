@@ -35,6 +35,21 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-VC7RP7LCXQ');
 </script>
+<style>
+/* 2026-12-10 Jing: compress homepage hero on desktop (>=769px); phone (<=768px) unchanged */
+@media (min-width:769px){
+  .hero-band{min-height:132px}
+  .hb-text{padding:6px 20px;row-gap:2px}
+  .hb-text h1{line-height:1.1}
+  .hb-text p.just{font-size:13px;line-height:1.36}
+  .hb-text>.hb-sub{margin-top:2px}
+  .hb-text p.subhint{margin-top:1px}
+}
+/* 1280-1439px: side rails narrow the hero, so widen the text column a little (58% -> 72%) to keep the blurb on 2 lines */
+@media (min-width:1280px) and (max-width:1439px){
+  .hb-text{width:72%;max-width:72%}
+}
+</style>
 </head>
 <body>
 <nav><div class="navshell"><div class="nav-in">
