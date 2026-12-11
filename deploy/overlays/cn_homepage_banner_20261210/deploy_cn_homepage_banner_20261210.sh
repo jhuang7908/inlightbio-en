@@ -6,8 +6,8 @@
 # Usage (on the server, as root): bash deploy_cn_homepage_banner_20261210.sh
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
-# Aliyun CN server cannot reach raw.githubusercontent.com (SSL_ERROR_SYSCALL); fetch via jsDelivr mirrors pinned to commit __PIN__.
-PIN="${PIN:-__PIN__}"
+# Aliyun CN server cannot reach raw.githubusercontent.com (SSL_ERROR_SYSCALL); fetch via jsDelivr mirrors pinned to commit 776a314b426c8bddcd5f0ad59b3a369e92c6980d.
+PIN="${PIN:-776a314b426c8bddcd5f0ad59b3a369e92c6980d}"
 RELPATH="deploy/overlays/cn_homepage_banner_20261210"
 MIRRORS="${MIRRORS:-cdn.jsdelivr.net fastly.jsdelivr.net gcore.jsdelivr.net}"
 TARNAME="overlay_cn_homepage_banner_20261210.tar.gz"
