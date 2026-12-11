@@ -3,7 +3,39 @@
 <channel>
   <title>InLight Bio</title><link>https://inlightbio.com/</link><description>New biomedical science briefs, plus biopharma out-licensing, NewCo and clinical-data briefs.</description><language>en</language>
   <atom:link href="https://inlightbio.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 17 Dec 2026 08:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0500</lastBuildDate>
+    <item>
+    <title>Inner hair cell-targeted AAV gene therapy for DFNB9 congenital deafness: a single-arm trial</title>
+    <link>https://inlightbio.com/science/w-dfnb9-aav-gene-therapy/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-dfnb9-aav-gene-therapy/</guid>
+    <pubDate>Mon, 07 Dec 2026 08:00:00 -0500</pubDate>
+    <category>Science</category>
+    <description>DFNB9 is an autosomal recessive congenital deafness caused by mutations in the OTOF (otoferlin) gene. A Chinese research team from Shanghai Ninth People's Hospital and ShanghaiTech University conducted a single-arm, dose-escalation trial using a novel AAV-WM04-hOTOF vector. Eight participants aged 1.0–28.0 years received intracochlear microinjections (10 µl) at low doses (8×10^10 or 2×10^11 vg per ear). Over a 26-week follow-up, no dose-limiting toxicity was observed. All treated ears showed improved hearing, with click-ABR thresholds decreasing from 94.4±0.6 to 41.3±6.3 dB nHL, and average ABR thresholds from &gt;95 to 55.2±5.1 dB nHL. These early results highlight the potential of inner hair cell-targeted AAV gene therapy for DFNB9, though the study is limited by its small sample size and short follow-up.</description>
+    </item>
+    <item>
+    <title>Engineered T cells extensively populate the healthy brain via calibrated signaling</title>
+    <link>https://inlightbio.com/science/w-4x3-cart-brain/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-4x3-cart-brain/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 -0500</pubDate>
+    <category>Science</category>
+    <description>This study from Gladstone Institutes and UCSF, led by Andrew C. Yang and first author William H. Xie, investigates the ability of engineered T cells to persist in the healthy brain. Traditionally, the scarcity of T cells in the brain has been attributed to the blood-brain barrier, but the authors propose that the key factor is the signalling state of the T cells themselves. By designing a '4X3' CAR with four mutated ITAMs and one distal intact ITAM, they achieved calibrated signalling that enables T cells to remain in the brain long-term. After a single systemic injection, over 200,000 4X3 CAR-T cells were detected in the healthy mouse brain without compromising blood-brain barrier integrity. In an Alzheimer's disease model, 4X3 CAR-T cells targeting Aβ located to amyloid plaques, promoted plaque clearance, and improved cognitive deficits. All findings are based on mouse models; no human data are reported.</description>
+    </item>
+    <item>
+    <title>NLRP3 in focus: BMS buys Halia for $1.8B as Kiniksa licenses AC Immune's oral NLRP3 portfolio</title>
+    <link>https://inlightbio.com/news/deal-nlrp3-bms-kiniksa/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/deal-nlrp3-bms-kiniksa/</guid>
+    <pubDate>Mon, 15 Dec 2026 08:00:00 -0500</pubDate>
+    <category>M&amp;A</category>
+    <description>On December 10, 2026, the NLRP3 inflammasome took centre stage: BMS agreed to acquire Halia for $1.8B in cash (oral allosteric NEK7 inhibitor ofirnoflast for LR-MDS), while Kiniksa licensed AC Immune's oral NLRP3 inhibitor portfolio (lead KPL-630) for about $68.7M upfront and near-term plus up to ~$749.6M in milestones.</description>
+    </item>
+    <item>
+    <title>SABCS 2026: first-line sac-TMT doubles PFS in triple-negative breast cancer (OptiTROP-Breast03)</title>
+    <link>https://inlightbio.com/news/conf-sabcs-sactmt-tnbc/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/conf-sabcs-sactmt-tnbc/</guid>
+    <pubDate>Mon, 15 Dec 2026 09:00:00 -0500</pubDate>
+    <category>Clinical</category>
+    <description>At the 49th San Antonio Breast Cancer Symposium (SABCS 2026), results from the phase III OptiTROP-Breast03 trial were presented, showing that first-line sacituzumab tirumotecan (sac-TMT) significantly prolonged median progression-free survival (PFS) to 12.1 months compared to 6.0 months with chemotherapy (hazard ratio [HR] 0.41, P&lt;0.001) in advanced triple-negative breast cancer (TNBC). Overall survival (OS) data remain immature. The main safety concern was ocular surface events (31.5%). The study was led by Fudan University Shanghai Cancer Center and funded by Kelun-Biotech, with results published simultaneously in NEJM.</description>
+    </item>
     <item>
     <title>Ulefnersen Phase 3 FUSION: first ALS therapy to improve both function and survival in FUS-ALS</title>
     <link>https://inlightbio.com/news/ulefnersen-fusion-als/</link>
