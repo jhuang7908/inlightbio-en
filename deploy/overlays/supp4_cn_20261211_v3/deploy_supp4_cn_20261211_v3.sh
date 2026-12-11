@@ -8,7 +8,7 @@
 # Usage (Aliyun SWAS Cloud Assistant, as root): bash deploy_supp4_cn_20261211_v3.sh
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
-PIN="${PIN:-__PIN__}"
+PIN="${PIN:-e3953b6599b4f701ebefcb35c5c1e0988504f3e8}"
 RELPATH="deploy/overlays/supp4_cn_20261211_v3"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 TAR="overlay_supp4_cn_20261211_v3.tar.gz"
