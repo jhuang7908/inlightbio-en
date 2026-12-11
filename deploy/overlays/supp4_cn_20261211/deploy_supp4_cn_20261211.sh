@@ -9,7 +9,7 @@
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
 # Aliyun CN server cannot reach raw.githubusercontent.com; fetch via jsDelivr pinned to this overlay's files merge commit.
-PIN="${PIN:-__PIN__}"
+PIN="${PIN:-f2de63097dd1c3264c66a77d73d4f99fd21a61eb}"
 RELPATH="deploy/overlays/supp4_cn_20261211"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 TAR="overlay_supp4_cn_20261211.tar.gz"
