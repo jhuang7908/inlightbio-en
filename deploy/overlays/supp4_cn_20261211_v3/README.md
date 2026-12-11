@@ -11,3 +11,5 @@ overlay_supp4_cn_20261211_v3.tar.gz is the files changed between live base thera
 The deploy script downloads only via jsDelivr pinned to this overlay's files merge commit (gcore first), checks sha256, backs up overwritten files, writes rollback.sh, verifies byte-for-byte, and checks live pages including that the homepage lead science item is PE, the PE page references v2, and the DFNB9 and 4X3 homepage summaries are not just 导语. Prints DEPLOY_OK on success.
 
 Default web root: /www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1
+
+SUPERSEDED by deploy/overlays/supp4_cn_20261211_v4/. Do not run this overlay.
