@@ -14,3 +14,5 @@ Usage (Aliyun SWAS Cloud Assistant, as root):
   bash deploy_supp4_cn_20261211.sh
 
 Default web root: /www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1
+
+SUPERSEDED by deploy/overlays/supp4_cn_20261211_v2/. Do not run this overlay.
