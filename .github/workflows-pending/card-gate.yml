@@ -1,0 +1,16 @@
+# Pending: move to .github/workflows/ once the token has workflow scope.
+name: card-gate
+on:
+  pull_request:
+    paths: ['index.html', 'science/**', 'news/**', 'img/**']
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr && pip install pillow numpy opencv-python-headless
+      - run: python3 tools/inlight_card_gate.py --site en --repo . --new-since origin/${{ github.base_ref }} --out /tmp/gate
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: card-gate, path: /tmp/gate }
