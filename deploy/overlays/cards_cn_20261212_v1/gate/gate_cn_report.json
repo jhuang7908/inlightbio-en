@@ -1,0 +1,208 @@
+[
+ {
+  "id": "w-20261207-9611b4342a",
+  "kind": "science",
+  "cover": "img/w-20261207-9611b4342a_card_v2_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/w-20261207-9611b4342a_card_v2_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "1600x1000 ar=1.600 want 1.60+-0.02"
+   },
+   {
+    "name": "colour_spec_science_card_v1",
+    "ok": true,
+    "detail": "{\"bg_rgb\": [252.1, 245.5, 240.5], \"colored_share\": 0.1734, \"a_median\": 0.31, \"b_median\": 3.22, \"hue_peak_bin\": 3}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0004 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('w-20261130-93b207d3', 1.84), ('w-20261130-7fdf5a5a', 1.86)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=w-20261207-9611b4342a_card_v2 cover=w-20261207-9611b4342a_card_v2"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/tmp/cards_build/gate/gate_cn_science_w-20261207-9611b4342a.png"
+ },
+ {
+  "id": "w-20261207-535259bddb",
+  "kind": "science",
+  "cover": "img/w-20261207-535259bddb_card_v2_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/w-20261207-535259bddb_card_v2_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "1600x1000 ar=1.600 want 1.60+-0.02"
+   },
+   {
+    "name": "colour_spec_science_card_v1",
+    "ok": true,
+    "detail": "{\"bg_rgb\": [250.8, 246.5, 240.8], \"colored_share\": 0.1062, \"a_median\": -0.36, \"b_median\": 2.98, \"hue_peak_bin\": 3}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0000 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('w-20261130-93b207d3', 1.02), ('w-20261130-7fdf5a5a', 0.83)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=w-20261207-535259bddb_card_v2 cover=w-20261207-535259bddb_card_v2"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/tmp/cards_build/gate/gate_cn_science_w-20261207-535259bddb.png"
+ },
+ {
+  "id": "deal-nlrp3-bms-kiniksa",
+  "kind": "deal",
+  "cover": "img/pal/deals/v12/deal_nlrp3_bms_kiniksa_20261215_v1_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/pal/deals/v12/deal_nlrp3_bms_kiniksa_20261215_v1_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "800x400 ar=2.000 want 2.00+-0.02"
+   },
+   {
+    "name": "colour_spec_deal_cover_v1",
+    "ok": true,
+    "detail": "{\"mean_dE00\": 0.75, \"frac_background_pp\": 1.54, \"frac_light_blue_pp\": -1.85, \"frac_mid_blue_pp\": 0.48, \"frac_navy_pp\": -0.17, \"frac_red_accent_pp\": 0.0, \"blue_hue_median_deg\": 0.2, \"blue_chroma_median\": 4.1}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0000 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('ulefnersen-fusion-als', 0.45), ('ribo-sobi-sirna-option', 1.16)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=deal_nlrp3_bms_kiniksa_20261215_v1 cover=deal_nlrp3_bms_kiniksa_20261215_v1"
+   },
+   {
+    "name": "page_first_image_is_cover",
+    "ok": true,
+    "detail": "body images in order: ['deal_nlrp3_bms_kiniksa_20261215_v1', 'deal_nlrp3_mech_20261215_v1']"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/tmp/cards_build/gate/gate_cn_deal_deal-nlrp3-bms-kiniksa.png"
+ },
+ {
+  "id": "conf-sabcs-sactmt-tnbc",
+  "kind": "deal",
+  "cover": "img/pal/deals/v12/conf_sabcs_sactmt_20261215_v1_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/pal/deals/v12/conf_sabcs_sactmt_20261215_v1_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "800x400 ar=2.000 want 2.00+-0.02"
+   },
+   {
+    "name": "colour_spec_deal_cover_v1",
+    "ok": true,
+    "detail": "{\"mean_dE00\": 0.32, \"frac_background_pp\": -0.63, \"frac_light_blue_pp\": 0.59, \"frac_mid_blue_pp\": 0.26, \"frac_navy_pp\": -0.28, \"frac_red_accent_pp\": 0.06, \"blue_hue_median_deg\": -0.1, \"blue_chroma_median\": 1.9}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0002 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('ulefnersen-fusion-als', 0.95), ('ribo-sobi-sirna-option', 0.61)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=conf_sabcs_sactmt_20261215_v1 cover=conf_sabcs_sactmt_20261215_v1"
+   },
+   {
+    "name": "page_first_image_is_cover",
+    "ok": true,
+    "detail": "body images in order: ['conf_sabcs_sactmt_20261215_v1', 'conf_sabcs_sactmt_mech_20261215_v1']"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/tmp/cards_build/gate/gate_cn_deal_conf-sabcs-sactmt-tnbc.png"
+ }
+]

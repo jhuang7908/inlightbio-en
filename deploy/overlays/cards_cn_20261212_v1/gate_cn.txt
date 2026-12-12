@@ -1,0 +1,47 @@
+[PASS] CN science  w-20261207-9611b4342a
+       cover: img/w-20261207-9611b4342a_card_v2_web.webp
+       ok  cover_field                cover=img/w-20261207-9611b4342a_card_v2_web.webp
+       ok  aspect                     1600x1000 ar=1.600 want 1.60+-0.02
+       ok  colour_spec_science_card_v1 {"bg_rgb": [252.1, 245.5, 240.5], "colored_share": 0.1734, "a_median": 0.31, "b_median": 3.22, "hue_peak_bin": 3}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0004 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('w-20261130-93b207d3', 1.84), ('w-20261130-7fdf5a5a', 1.86)] (limit 9)
+       ok  og_image_is_cover          og:image=w-20261207-9611b4342a_card_v2 cover=w-20261207-9611b4342a_card_v2
+       ok  no_internal_placeholders   none
+       montage: /tmp/cards_build/gate/gate_cn_science_w-20261207-9611b4342a.png
+[PASS] CN science  w-20261207-535259bddb
+       cover: img/w-20261207-535259bddb_card_v2_web.webp
+       ok  cover_field                cover=img/w-20261207-535259bddb_card_v2_web.webp
+       ok  aspect                     1600x1000 ar=1.600 want 1.60+-0.02
+       ok  colour_spec_science_card_v1 {"bg_rgb": [250.8, 246.5, 240.8], "colored_share": 0.1062, "a_median": -0.36, "b_median": 2.98, "hue_peak_bin": 3}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0000 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('w-20261130-93b207d3', 1.02), ('w-20261130-7fdf5a5a', 0.83)] (limit 9)
+       ok  og_image_is_cover          og:image=w-20261207-535259bddb_card_v2 cover=w-20261207-535259bddb_card_v2
+       ok  no_internal_placeholders   none
+       montage: /tmp/cards_build/gate/gate_cn_science_w-20261207-535259bddb.png
+[PASS] CN deal  deal-nlrp3-bms-kiniksa
+       cover: img/pal/deals/v12/deal_nlrp3_bms_kiniksa_20261215_v1_web.webp
+       ok  cover_field                cover=img/pal/deals/v12/deal_nlrp3_bms_kiniksa_20261215_v1_web.webp
+       ok  aspect                     800x400 ar=2.000 want 2.00+-0.02
+       ok  colour_spec_deal_cover_v1  {"mean_dE00": 0.75, "frac_background_pp": 1.54, "frac_light_blue_pp": -1.85, "frac_mid_blue_pp": 0.48, "frac_navy_pp": -0.17, "frac_red_accent_pp": 0.0, "blue_hue_median_deg": 0.2, "blue_chroma_median": 4.1}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0000 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('ulefnersen-fusion-als', 0.45), ('ribo-sobi-sirna-option', 1.16)] (limit 9)
+       ok  og_image_is_cover          og:image=deal_nlrp3_bms_kiniksa_20261215_v1 cover=deal_nlrp3_bms_kiniksa_20261215_v1
+       ok  page_first_image_is_cover  body images in order: ['deal_nlrp3_bms_kiniksa_20261215_v1', 'deal_nlrp3_mech_20261215_v1']
+       ok  no_internal_placeholders   none
+       montage: /tmp/cards_build/gate/gate_cn_deal_deal-nlrp3-bms-kiniksa.png
+[PASS] CN deal  conf-sabcs-sactmt-tnbc
+       cover: img/pal/deals/v12/conf_sabcs_sactmt_20261215_v1_web.webp
+       ok  cover_field                cover=img/pal/deals/v12/conf_sabcs_sactmt_20261215_v1_web.webp
+       ok  aspect                     800x400 ar=2.000 want 2.00+-0.02
+       ok  colour_spec_deal_cover_v1  {"mean_dE00": 0.32, "frac_background_pp": -0.63, "frac_light_blue_pp": 0.59, "frac_mid_blue_pp": 0.26, "frac_navy_pp": -0.28, "frac_red_accent_pp": 0.06, "blue_hue_median_deg": -0.1, "blue_chroma_median": 1.9}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0002 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('ulefnersen-fusion-als', 0.95), ('ribo-sobi-sirna-option', 0.61)] (limit 9)
+       ok  og_image_is_cover          og:image=conf_sabcs_sactmt_20261215_v1 cover=conf_sabcs_sactmt_20261215_v1
+       ok  page_first_image_is_cover  body images in order: ['conf_sabcs_sactmt_20261215_v1', 'conf_sabcs_sactmt_mech_20261215_v1']
+       ok  no_internal_placeholders   none
+       montage: /tmp/cards_build/gate/gate_cn_deal_conf-sabcs-sactmt-tnbc.png
+GATE RESULT: PASS  (4 checked, 0 failed)
