@@ -11,7 +11,7 @@
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
 SITE="${SITE:-https://inlightbio.cn}"
-PIN="${PIN:-__PIN__}"
+PIN="${PIN:-949ffa5bdc89f54c85bcc2d4b8a2f253740e4513}"
 RELPATH="deploy/overlays/datefix_cn_20261212_v1"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 TAR="overlay_datefix_cn_20261212_v1.tar.gz"
