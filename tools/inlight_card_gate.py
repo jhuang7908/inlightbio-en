@@ -180,7 +180,38 @@ def science_check(path):
     nums = dict(bg_rgb=m['bg_rgb'], colored_share=m['colored_share'], a_median=m['a_median'], b_median=m['b_median'], hue_peak_bin=m['hue_peak_bin'])
     return fails, nums
 
-def check_item(kind, item, mech_names, neighbours, repo, relroot):
+PLACEHOLDER = re.compile(r'(\[待确认\]|\[Pending Confirmation\]|\[TODO|\[待补|\[TBD\]|<b>\[待)', re.I)
+
+def page_path(site, kind, item_id):
+    if site == 'cn':
+        return 'pages/article/%s.html' % item_id
+    return ('science/%s/index.html' if kind == 'science' else 'news/%s/index.html') % item_id
+
+def stem(name):
+    n = os.path.basename(name).split('?')[0]
+    n = re.sub(r'\.(webp|jpg|jpeg|png)$', '', n)
+    return re.sub(r'_web$', '', n)
+
+def page_checks(site, kind, item, repo):
+    """Article page: og:image is the card/cover, deal covers sit above the mech figure, no internal placeholders."""
+    out = []
+    rel = page_path(site, kind, item['id'])
+    path = os.path.join(repo, rel)
+    if not os.path.exists(path):
+        return [('article_page', False, 'missing ' + rel)]
+    h = read_text(path)
+    m = re.search(r'property="og:image" content="([^"]+)"', h)
+    og = stem(m.group(1)) if m else None
+    out.append(('og_image_is_cover', bool(og) and og == stem(item['cover']), 'og:image=%s cover=%s' % (og, stem(item['cover']))))
+    if kind == 'deal':
+        imgs = [stem(x) for x in re.findall(r'<img[^>]*src="[^"]*(?:/img/pal/deals/|/img/deals/)[^"]*"', h) and re.findall(r'<img[^>]*src="([^"]*(?:/img/pal/deals/|/img/deals/)[^"]*)"', h)]
+        first_ok = bool(imgs) and imgs[0] == stem(item['cover']) and not BAD_NAME.search(imgs[0])
+        out.append(('page_first_image_is_cover', first_ok, 'body images in order: %s' % imgs[:3]))
+    ph = PLACEHOLDER.findall(h)
+    out.append(('no_internal_placeholders', not ph, 'found %s' % ph[:3] if ph else 'none'))
+    return out
+
+def check_item(kind, item, mech_names, neighbours, repo, relroot, site='cn'):
     """Returns dict(id, cover, result, checks=[(name, ok, detail)])."""
     cover = item['cover']
     path = os.path.join(repo, cover)
@@ -219,6 +250,8 @@ def check_item(kind, item, mech_names, neighbours, repo, relroot):
         add('neighbour_tone', all(d <= MAX_NEIGHBOUR_DE for _, d in des), 'dE00 vs live neighbours %s (limit %.0f)' % (des, MAX_NEIGHBOUR_DE))
     else:
         add('neighbour_tone', True, 'n/a (no unselected live neighbour in this column; colour spec still applies)')
+    for name, ok, detail in page_checks(site, kind, item, repo):
+        add(name, ok, detail)
     res['result'] = 'PASS' if all(c['ok'] for c in res['checks']) else 'FAIL'
     return res
 
@@ -288,7 +321,7 @@ def main():
         # the two nearest published neighbours (prefer older than the item, else any)
         older = [x for x in lst[pos + 1:] if x['id'] not in selected_ids]
         neigh = (older + [x for x in neigh if x not in older])[:2]
-        r = check_item(kind, it, set(), neigh, repo, '')
+        r = check_item(kind, it, set(), neigh, repo, '', a.site)
         mp = montage(repo, a.site, kind, it, neigh, a.out)
         r['montage'] = mp
         results.append(r)
