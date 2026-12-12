@@ -10,7 +10,7 @@
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
 SITE="${SITE:-https://inlightbio.cn}"
-PIN="${PIN:-__PIN__}"
+PIN="${PIN:-fa26bea7721a4f6aec432580183ea64330951e6d}"
 RELPATH="deploy/overlays/cards_cn_20261212_v1"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 TAR="overlay_cards_cn_20261212_v1.tar.gz"
