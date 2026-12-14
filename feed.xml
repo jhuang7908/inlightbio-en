@@ -3,7 +3,31 @@
 <channel>
   <title>InLight Bio</title><link>https://inlightbio.com/</link><description>New biomedical science briefs, plus biopharma out-licensing, NewCo and clinical-data briefs.</description><language>en</language>
   <atom:link href="https://inlightbio.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 08:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 14 Dec 2026 10:00:00 -0500</lastBuildDate>
+    <item>
+    <title>A BAP1-deficient tumour rewires the brainstem: from local norepinephrine to systemic myelopoiesis</title>
+    <link>https://inlightbio.com/science/w-bap1-tumor-brainstem/</link>
+    <guid isPermaLink="true">https://inlightbio.com/science/w-bap1-tumor-brainstem/</guid>
+    <pubDate>Sun, 14 Dec 2026 08:00:00 -0500</pubDate>
+    <category>Science</category>
+    <description>A recent Science study reveals a tumour-to-brainstem circuit in BAP1-deficient cancers, linking local norepinephrine synthesis to systemic myelopoiesis and cardiovascular dysfunction. Clinical observations in hepatocellular carcinoma cohorts show that patients with BAP1 mutations exhibit elevated blood pressure, heart rate, peripheral norepinephrine, and increased neutrophil and monocyte counts. Mechanistically, BAP1-deficient tumour cells upregulate dopamine β-hydroxylase, synthesising and secreting norepinephrine, which promotes sensory neuron activity and local nerve fibre density. Multi-synaptic tracing and tissue clearing demonstrate a tumour-to-locus coeruleus pathway, mainly via the nodose ganglion. Locus coeruleus activation amplifies sympathetic outflow, increasing peripheral norepinephrine and driving myeloid-biased haematopoiesis through ADRB2 signalling in haematopoietic progenitors. Interrupting this circuit suppresses tumour growth in mouse models. Full causal evidence is primarily from mice; human neural input routes and long-term autonomic-haematopoietic dynamics remain to be prospectively validated.</description>
+    </item>
+    <item>
+    <title>Innovent licenses oral RaniPill version of IL-23 antibody picankibart to Rani, takes options on 8 targets</title>
+    <link>https://inlightbio.com/news/deal-innovent-rani-picankibart/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/deal-innovent-rani-picankibart/</guid>
+    <pubDate>Sun, 14 Dec 2026 09:00:00 -0500</pubDate>
+    <category>Licensing</category>
+    <description>Innovent Biologics ("Innovent") and Rani Therapeutics ("Rani") have entered into an agreement to develop an oral capsule formulation of the approved IL-23p19 monoclonal antibody picankibart (IBI112) using Rani's RaniPill® platform, with cross-licensing of regional and platform rights.</description>
+    </item>
+    <item>
+    <title>Legend's in vivo CAR-T LB2501 at ASH 2026: 100% CR at dose level 2 in B-cell lymphoma, no lymphodepletion</title>
+    <link>https://inlightbio.com/news/conf-legend-lb2501-ash/</link>
+    <guid isPermaLink="true">https://inlightbio.com/news/conf-legend-lb2501-ash/</guid>
+    <pubDate>Sun, 14 Dec 2026 10:00:00 -0500</pubDate>
+    <category>Clinical</category>
+    <description>Legend Biotech presented at ASH 2026 that its dual-target in vivo CAR-T LB2501 achieved 100% complete response in dose level 2 (9 patients), with 5 of 6 maintaining CR at 6 months, using a single infusion and no lymphodepletion, with manageable safety.</description>
+    </item>
     <item>
     <title>Inner hair cell-targeted AAV gene therapy for DFNB9 congenital deafness: a single-arm trial</title>
     <link>https://inlightbio.com/science/w-dfnb9-aav-gene-therapy/</link>
