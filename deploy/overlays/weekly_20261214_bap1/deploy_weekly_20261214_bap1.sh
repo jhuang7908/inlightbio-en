@@ -6,7 +6,7 @@
 set -euo pipefail
 ROOT="${ROOT:-/www/wwwroot/inlightbio_cn_rel_20261130_99685ff_v1}"
 SITE="${SITE:-https://inlightbio.cn}"
-PIN="${PIN:?set PIN to the inlightbio-en commit SHA that contains this overlay}"
+PIN="${PIN:-e49b9d7f329aacdf0acf23795dbb620b07b768e9}"
 RELPATH="deploy/overlays/weekly_20261214_bap1"
 MIRRORS="${MIRRORS:-gcore.jsdelivr.net cdn.jsdelivr.net fastly.jsdelivr.net}"
 TAR="overlay_weekly_20261214_bap1.tar.gz"
