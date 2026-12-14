@@ -1,0 +1,159 @@
+[
+ {
+  "id": "w-20261214-e84058fe",
+  "kind": "science",
+  "cover": "img/w-20261214-e84058fe_card_v1.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/w-20261214-e84058fe_card_v1.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "640x400 ar=1.600 want 1.60+-0.02"
+   },
+   {
+    "name": "colour_spec_science_card_v1",
+    "ok": true,
+    "detail": "{\"bg_rgb\": [249.7, 246.9, 241.8], \"colored_share\": 0.1955, \"a_median\": -0.02, \"b_median\": 2.14, \"hue_peak_bin\": 3}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0000 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('w-20261216-6b1f2a90', 1.94), ('w-20261207-9611b4342a', 1.33)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=w-20261214-e84058fe_card_v1 cover=w-20261214-e84058fe_card_v1"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_science_w-20261214-e84058fe.png"
+ },
+ {
+  "id": "deal-innovent-rani-picankibart",
+  "kind": "deal",
+  "cover": "img/pal/deals/v12/deal_innovent_rani_20261214_v1_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/pal/deals/v12/deal_innovent_rani_20261214_v1_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "1280x640 ar=2.000 want 2.00+-0.02"
+   },
+   {
+    "name": "colour_spec_deal_cover_v1",
+    "ok": true,
+    "detail": "{\"mean_dE00\": 2.8, \"frac_background_pp\": 1.47, \"frac_light_blue_pp\": -4.24, \"frac_mid_blue_pp\": 1.74, \"frac_navy_pp\": 0.96, \"frac_red_accent_pp\": 0.06, \"blue_hue_median_deg\": -0.2, \"blue_chroma_median\": -4.9}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0003 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('deal-nlrp3-bms-kiniksa', 2.35), ('conf-sabcs-sactmt-tnbc', 2.84)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=deal_innovent_rani_20261214_v1 cover=deal_innovent_rani_20261214_v1"
+   },
+   {
+    "name": "page_first_image_is_cover",
+    "ok": true,
+    "detail": "body images in order: ['deal_innovent_rani_20261214_v1', 'deal_innovent_rani_mech_20261214_v1']"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_deal_deal-innovent-rani-picankibart.png"
+ },
+ {
+  "id": "conf-legend-lb2501-ash",
+  "kind": "deal",
+  "cover": "img/pal/deals/v12/conf_legend_lb2501_20261214_v1_web.webp",
+  "checks": [
+   {
+    "name": "cover_field",
+    "ok": true,
+    "detail": "cover=img/pal/deals/v12/conf_legend_lb2501_20261214_v1_web.webp"
+   },
+   {
+    "name": "aspect",
+    "ok": true,
+    "detail": "1280x640 ar=2.000 want 2.00+-0.02"
+   },
+   {
+    "name": "colour_spec_deal_cover_v1",
+    "ok": true,
+    "detail": "{\"mean_dE00\": 1.52, \"frac_background_pp\": -2.88, \"frac_light_blue_pp\": 0.08, \"frac_mid_blue_pp\": 1.87, \"frac_navy_pp\": 0.94, \"frac_red_accent_pp\": 0.0, \"blue_hue_median_deg\": 0.2, \"blue_chroma_median\": -4.2}"
+   },
+   {
+    "name": "no_text_ocr",
+    "ok": true,
+    "detail": "0 clear words []"
+   },
+   {
+    "name": "no_line_art_diagram",
+    "ok": true,
+    "detail": "dark-neutral share 0.0006 (limit 0.005)"
+   },
+   {
+    "name": "neighbour_tone",
+    "ok": true,
+    "detail": "dE00 vs live neighbours [('deal-nlrp3-bms-kiniksa', 1.47), ('conf-sabcs-sactmt-tnbc', 1.61)] (limit 9)"
+   },
+   {
+    "name": "og_image_is_cover",
+    "ok": true,
+    "detail": "og:image=conf_legend_lb2501_20261214_v1 cover=conf_legend_lb2501_20261214_v1"
+   },
+   {
+    "name": "page_first_image_is_cover",
+    "ok": true,
+    "detail": "body images in order: ['conf_legend_lb2501_20261214_v1', 'conf_legend_lb2501_mech_20261214_v1']"
+   },
+   {
+    "name": "no_internal_placeholders",
+    "ok": true,
+    "detail": "none"
+   }
+  ],
+  "result": "PASS",
+  "montage": "/workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_deal_conf-legend-lb2501-ash.png"
+ }
+]

@@ -1,0 +1,36 @@
+[PASS] CN science  w-20261214-e84058fe
+       cover: img/w-20261214-e84058fe_card_v1.webp
+       ok  cover_field                cover=img/w-20261214-e84058fe_card_v1.webp
+       ok  aspect                     640x400 ar=1.600 want 1.60+-0.02
+       ok  colour_spec_science_card_v1 {"bg_rgb": [249.7, 246.9, 241.8], "colored_share": 0.1955, "a_median": -0.02, "b_median": 2.14, "hue_peak_bin": 3}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0000 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('w-20261216-6b1f2a90', 1.94), ('w-20261207-9611b4342a', 1.33)] (limit 9)
+       ok  og_image_is_cover          og:image=w-20261214-e84058fe_card_v1 cover=w-20261214-e84058fe_card_v1
+       ok  no_internal_placeholders   none
+       montage: /workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_science_w-20261214-e84058fe.png
+[PASS] CN deal  deal-innovent-rani-picankibart
+       cover: img/pal/deals/v12/deal_innovent_rani_20261214_v1_web.webp
+       ok  cover_field                cover=img/pal/deals/v12/deal_innovent_rani_20261214_v1_web.webp
+       ok  aspect                     1280x640 ar=2.000 want 2.00+-0.02
+       ok  colour_spec_deal_cover_v1  {"mean_dE00": 2.8, "frac_background_pp": 1.47, "frac_light_blue_pp": -4.24, "frac_mid_blue_pp": 1.74, "frac_navy_pp": 0.96, "frac_red_accent_pp": 0.06, "blue_hue_median_deg": -0.2, "blue_chroma_median": -4.9}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0003 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('deal-nlrp3-bms-kiniksa', 2.35), ('conf-sabcs-sactmt-tnbc', 2.84)] (limit 9)
+       ok  og_image_is_cover          og:image=deal_innovent_rani_20261214_v1 cover=deal_innovent_rani_20261214_v1
+       ok  page_first_image_is_cover  body images in order: ['deal_innovent_rani_20261214_v1', 'deal_innovent_rani_mech_20261214_v1']
+       ok  no_internal_placeholders   none
+       montage: /workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_deal_deal-innovent-rani-picankibart.png
+[PASS] CN deal  conf-legend-lb2501-ash
+       cover: img/pal/deals/v12/conf_legend_lb2501_20261214_v1_web.webp
+       ok  cover_field                cover=img/pal/deals/v12/conf_legend_lb2501_20261214_v1_web.webp
+       ok  aspect                     1280x640 ar=2.000 want 2.00+-0.02
+       ok  colour_spec_deal_cover_v1  {"mean_dE00": 1.52, "frac_background_pp": -2.88, "frac_light_blue_pp": 0.08, "frac_mid_blue_pp": 1.87, "frac_navy_pp": 0.94, "frac_red_accent_pp": 0.0, "blue_hue_median_deg": 0.2, "blue_chroma_median": -4.2}
+       ok  no_text_ocr                0 clear words []
+       ok  no_line_art_diagram        dark-neutral share 0.0006 (limit 0.005)
+       ok  neighbour_tone             dE00 vs live neighbours [('deal-nlrp3-bms-kiniksa', 1.47), ('conf-sabcs-sactmt-tnbc', 1.61)] (limit 9)
+       ok  og_image_is_cover          og:image=conf_legend_lb2501_20261214_v1 cover=conf_legend_lb2501_20261214_v1
+       ok  page_first_image_is_cover  body images in order: ['conf_legend_lb2501_20261214_v1', 'conf_legend_lb2501_mech_20261214_v1']
+       ok  no_internal_placeholders   none
+       montage: /workspace/inlight_weekly_20261214/work/overlay_cn_20261214/gate/gate_cn_deal_conf-legend-lb2501-ash.png
+GATE RESULT: PASS  (3 checked, 0 failed)
