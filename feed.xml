@@ -3,7 +3,63 @@
 <channel>
   <title>InLight Bio</title><link>https://inlightbio.com/</link><description>New biomedical science briefs, plus biopharma out-licensing, NewCo and clinical-data briefs.</description><language>en</language>
   <atom:link href="https://inlightbio.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 14 Dec 2026 10:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 10:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Exhaustion-resistant TCR-T cells: tuning the distal CD3ζ ITAM (ITAM M3) for solid tumours</title>
+      <link>https://inlightbio.com/science/w-tcrt-cd3z-itam-m3/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-tcrt-cd3z-itam-m3/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>A Cell study published online on December 23, 2026 engineered the signalling modules of the CD3ζ chain in TCR-engineered T cells and used an in vivo high-throughput screen of primary TCR-T cells to identify a CD3ζ variant with the distal ITAM inactivated, called ITAM M3. Under chronic antigen stimulation, ITAM M3 TCR-T cells showed enhanced proliferation, sustained cytotoxicity and reduced exhaustion phenotypes. In multiple solid tumour models, ITAM M3 conferred superior antitumour efficacy compared with conventional TCR-T cells. This brief is based on the publicly available abstract.</description>
+    </item>
+    <item>
+      <title>CAR-DC1s use nanobody CARs to cross-present neoantigens and drive polyclonal T cell immunity</title>
+      <link>https://inlightbio.com/science/w-car-dc1-neoantigen/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-car-dc1-neoantigen/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>A Nature study published online on December 16, 2026 shows that replacing conventional antibody fragments with single-domain nanobodies overcomes a dendritic cell lineage-specific limitation in CAR surface expression on type 1 conventional dendritic cells (DC1s). By optimizing TLR4-derived elements in this scaffold, the authors built a receptor that couples tumour engagement to Toll-like receptor signalling and enhances activation, capture and cross-presentation of endogenous antigens. In a heterogeneous syngeneic sarcoma model, CAR-DC1s induced complete tumour rejection and durable memory, and expanded a polyclonal, recall-competent tumour-specific T cell repertoire. This brief is based on the publicly available abstract.</description>
+    </item>
+    <item>
+      <title>CXCL13+ CD8+ T cells distinguish oral dysplasia lesions that progress to cancer</title>
+      <link>https://inlightbio.com/science/w-oral-dysplasia-cxcl13/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-oral-dysplasia-cxcl13/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>A Nature study published online on December 23, 2026 reports a retrospective human cohort in which T cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguish lesions that progress from those that do not. Progressing lesions were characterized by robust infiltration of CXCL13+ CD8+ T cells near dysplastic epithelial cells and by macrophages expressing interferon-stimulated genes, including CXCL9, CXCL10 and CXCL11. The transition to invasive cancer was marked by a shift of these T cells from the epithelium to the underlying stroma. This brief is based on the publicly available abstract.</description>
+    </item>
+    <item>
+      <title>Amgen pays $500 million upfront to Soufflé for siRNA delivery beyond the liver</title>
+      <link>https://inlightbio.com/news/deal-amgen-souffle-sirna/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/deal-amgen-souffle-sirna/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Deals &amp; Financing</category>
+      <description>Amgen and Soufflé Therapeutics announced on December 21, 2026 a multiyear research collaboration and license agreement to discover and develop siRNA medicines across multiple cell types, using Soufflé's REMEDY receptor-mediated delivery engine. Amgen will pay $500 million upfront and plans a separate equity investment of at least $150 million and up to $200 million. Soufflé is eligible for up to $6.35 billion in contingent milestones, for a total potential value of up to $7.1 billion excluding royalties.</description>
+    </item>
+    <item>
+      <title>FDA approves ianalumab as first treatment for severe Sjögren's and Galleri as first multi-cancer blood test</title>
+      <link>https://inlightbio.com/news/fda-ianalumab-galleri-approvals/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/fda-ianalumab-galleri-approvals/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Regulatory</category>
+      <description>On December 15, 2026, the FDA approved Novartis's Khondaya (ianalumab-bdux) as the first treatment of its kind for adults with severe Sjögren's disease, and approved GRAIL's Galleri, the first multi-cancer detection blood test to receive FDA approval, for adults aged 50 and older.</description>
+    </item>
+    <item>
+      <title>Bayer and Ribo sign heart-targeted siRNA deal: EUR 34 million upfront and near-term, milestones up to EUR 1 billion</title>
+      <link>https://inlightbio.com/news/deal-bayer-ribo-heart-sirna/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/deal-bayer-ribo-heart-sirna/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Deals &amp; Financing</category>
+      <description>Bayer and Suzhou Ribo Life Science announced on December 16, 2026 a global research collaboration and license agreement for heart-targeted siRNA conjugates. Ribo will receive upfront and near-term payments of EUR 34 million and is eligible for additional milestones of up to EUR 1 billion, plus tiered royalties on two initial programs. The agreement includes an option to extend the collaboration to up to six additional programs.</description>
+    </item>
+    <item>
+      <title>Milvexian misses primary endpoint in phase 3 LIBREXIA Stroke, with no increase in major bleeding</title>
+      <link>https://inlightbio.com/news/milvexian-librexia-stroke/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/milvexian-librexia-stroke/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Regulatory</category>
+      <description>Bristol Myers Squibb, in collaboration with Johnson &amp; Johnson, announced on December 14, 2026 that the phase 3 LIBREXIA Stroke trial of the oral FXIa inhibitor milvexian did not meet its primary endpoint of reducing recurrent stroke. Results showed a numerical reduction in stroke, but superiority over placebo was not established. Milvexian was well tolerated, with no increase in major bleeding. Topline results from LIBREXIA AF are expected in the first quarter of 2027.</description>
+    </item>
     <item>
     <title>A BAP1-deficient tumour rewires the brainstem: from local norepinephrine to systemic myelopoiesis</title>
     <link>https://inlightbio.com/science/w-bap1-tumor-brainstem/</link>
