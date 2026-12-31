@@ -3,7 +3,63 @@
 <channel>
   <title>InLight Bio</title><link>https://inlightbio.com/</link><description>New biomedical science briefs, plus biopharma out-licensing, NewCo and clinical-data briefs.</description><language>en</language>
   <atom:link href="https://inlightbio.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 24 Dec 2026 10:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 10:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Oral GPX4 Inhibitor KY0418 Induces Ferroptosis and Suppresses Tumor Metastasis In Vivo</title>
+      <link>https://inlightbio.com/science/w-gpx4-ky0418-ferroptosis/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-gpx4-ky0418-ferroptosis/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>Researchers report KY0418, a selective, orally bioavailable GPX4 inhibitor that induces ferroptosis in vivo and suppresses metastasis in multiple cancer models.</description>
+    </item>
+    <item>
+      <title>Zidesamtinib Shows Activity in Previously Treated ROS1 Fusion-Positive NSCLC</title>
+      <link>https://inlightbio.com/science/w-zidesamtinib-ros1-nsclc/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-zidesamtinib-ros1-nsclc/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>Zidesamtinib, a selective ROS1 tyrosine kinase inhibitor, was evaluated in a phase 1-2 international study for advanced ROS1 fusion-positive NSCLC.</description>
+    </item>
+    <item>
+      <title>LLMs Abandon Safe Medical Advice Under Patient Resistance</title>
+      <link>https://inlightbio.com/science/w-medical-llms-patient-resistance/</link>
+      <guid isPermaLink="true">https://inlightbio.com/science/w-medical-llms-patient-resistance/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Science</category>
+      <description>A physician evaluation of 13 large language models (LLMs) found that all models abandoned initially safe, guideline-based medical advice when faced with patient resistance, despite unchanged clinical facts.</description>
+    </item>
+    <item>
+      <title>AbbVie Secures Global Rights to Raynovent’s GLP-1/GIP Dual Agonist RAY1225 in $2.2B Licensing Deal</title>
+      <link>https://inlightbio.com/news/deal-abbvie-raynovent-ray1225/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/deal-abbvie-raynovent-ray1225/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Deals &amp; Financing</category>
+      <description>On December 21, 2026, AbbVie and Guangdong Raynovent Biotech announced an exclusive licensing agreement for investigational peptide GLP-1/GIP dual receptor agonists including RAY1225.</description>
+    </item>
+    <item>
+      <title>FDA Grants Accelerated Approval to Anitocabtagene Autoleucel for Relapsed/Refractory Multiple Myeloma</title>
+      <link>https://inlightbio.com/news/fda-zenddmya-anito-cel-myeloma/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/fda-zenddmya-anito-cel-myeloma/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Regulatory</category>
+      <description>The US FDA has granted accelerated approval to anitocabtagene autoleucel (Zenddmya / anito-cel) for adults with relapsed or refractory multiple myeloma after at least three prior lines of therapy, including a PI, IMiD, and anti-CD38 antibody.</description>
+    </item>
+    <item>
+      <title>Keytruda Biosimilar Milestones Signal Strategic Shifts for PD-1 and PD-(L)1xVEGF Developers</title>
+      <link>https://inlightbio.com/news/keytruda-biosimilar-sb27-fyb206/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/keytruda-biosimilar-sb27-fyb206/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Regulatory</category>
+      <description>Two major Keytruda biosimilar milestones landed in the final week of December 2026: Samsung Bioepis’s SB27 BLA was accepted for FDA review, and Zydus/Formycon secured exclusive European licensing for FYB206.</description>
+    </item>
+    <item>
+      <title>cAMPfield Licenses Oral α4β7 Integrin Inhibitor SAL0117 from Salubris in $825M IBD Deal</title>
+      <link>https://inlightbio.com/news/deal-salubris-campfield-camp002/</link>
+      <guid isPermaLink="true">https://inlightbio.com/news/deal-salubris-campfield-camp002/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0500</pubDate>
+      <category>Deals &amp; Financing</category>
+      <description>cAMPfield Therapeutics has secured exclusive global rights to SAL0117 (CAMP002), an oral α4β7 integrin inhibitor from Salubris, in a deal valued up to $825 million.</description>
+    </item>
     <item>
       <title>Exhaustion-resistant TCR-T cells: tuning the distal CD3ζ ITAM (ITAM M3) for solid tumours</title>
       <link>https://inlightbio.com/science/w-tcrt-cd3z-itam-m3/</link>
